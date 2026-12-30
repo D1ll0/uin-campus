@@ -1,3 +1,9 @@
 code;batiment;capacite;projecteur;postes
 A1;Bloc A;60;1;0
-LABO1;Bloc B;30;1;1
+A2;Bloc A;50;1;0
+A3;Bloc A;40;0;0
+B1;Bloc B;35;1;0
+B2;Bloc B;30;1;0
+LABO1;Bloc C;30;1;1
+LABO2;Bloc C;25;1;1
+LABO3;Bloc C;20;0;1
