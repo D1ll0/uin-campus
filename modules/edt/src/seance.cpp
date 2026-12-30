@@ -361,12 +361,22 @@ void menu(EmploiDuTemps& edt) {
 
 
 
-int main()  {
+int main()
+{
+    std::cout << "\n========== VERIFICATION DES TESTS ==========\n";
+    verifier();
+
+    std::cout << "\n========== LANCEMENT DE L'APPLICATION ==========\n";
 
     EmploiDuTemps edt;
-    edt.ajouter(std::make_unique<CM>("INF201", "ENS01", "G1", "A101", Creneau(Jour::Lundi, 480, 600)));
+    edt.ajouter(std::make_unique<CM>(
+        "INF201", "ENS01", "G1", "A101",
+        Creneau(Jour::Lundi, 480, 600)
+    ));
+
     menu(edt);
 
     return 0;
-
 }
+
+    
