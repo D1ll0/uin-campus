@@ -33,3 +33,4 @@ target_link_libraries(uincampus_core PRIVATE uincampus_options)
 
 add_executable(uin-campus app/main.cpp)
 target_link_libraries(uin-campus PRIVATE uincampus_core uincampus_options)
+add_subdirectory(modules/edt)
